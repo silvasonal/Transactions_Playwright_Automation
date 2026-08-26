@@ -33,7 +33,7 @@ Select `Unmatched`.
 
 Check that the transaction count becomes less than the full 55 transactions.
 
-**Note:** The `Unmatched` option does not have a reliable/stable locator, so the locator may need to be updated.
+**Note:** Note: The Unmatched option does not currently have a reliable or stable locator, so the locator may need to be updated. As a result, this test may fail.
 
 ### Test 2 - Search
 
@@ -49,7 +49,7 @@ Click `Clear all`.
 
 Check that all 55 transactions are shown again.
 
-**Note:** This test also uses the `Unmatched` filter. The current `Unmatched` locator is not reliably captured by Playwright, so this locator may need to replaced with a stable testid.
+**Note:** Note: The Unmatched option does not currently have a reliable or stable locator. As a result, this test might also fail.
 
 ## What I would improve later
 
